@@ -16,7 +16,7 @@
 
 ## 工具清單
 （之後加新工具時會自動更新）
-- （尚無）
+- **teaching-plan**：AI 教學計畫產生器 — `tools/teaching-plan/index.html`。輸入年級、單元名稱、節數，呼叫 Claude API 產出符合 108 課綱 AI 素養的完整教學計畫。純前端 HTML，API Key 存 localStorage。
 
 ## 工作注意事項
 - 學生資料一律去識別化（只用座號 + 班級代號）
