@@ -266,6 +266,55 @@
       color: var(--gray);
       margin-top: 40px;
     }
+
+    /* ── Mobile (≤ 600px) ── */
+    @media (max-width: 600px) {
+      header {
+        padding: 14px 16px;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      header h1 { font-size: 18px; }
+      header p  { font-size: 12px; }
+      #settingsBtn { padding: 6px 12px; font-size: 12px; }
+
+      .container {
+        margin: 16px auto;
+        padding: 0 12px 40px;
+      }
+
+      .card {
+        padding: 18px 16px;
+        border-radius: 10px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .api-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .api-row input { width: 100%; }
+      .btn-save { text-align: center; }
+
+      #planContent {
+        padding: 16px 14px;
+        font-size: 13.5px;
+      }
+
+      #generateBtn {
+        font-size: 15px;
+        padding: 12px;
+      }
+
+      .output-header {
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      #copyBtn { width: 100%; text-align: center; }
+    }
   </style>
 </head>
 <body>
